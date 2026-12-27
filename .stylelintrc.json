@@ -4,7 +4,7 @@
         "stylelint-config-tailwindcss"
     ],
     "rules": {
-        "at-rule-no-deprecated": [
+        "at-rule-prelude-no-invalid": [
             true,
             {
                 "ignoreAtRules": [
